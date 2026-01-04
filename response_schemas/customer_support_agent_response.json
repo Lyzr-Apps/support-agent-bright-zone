@@ -1,0 +1,50 @@
+{
+  "agent_name": "Customer Support Agent",
+  "agent_id": "695aba48c2dad05ba69ac4ea",
+  "agent_purpose": "assistant",
+  "description": "Customer support agent that answers queries using knowledge base, maintains conversation context, and provides friendly professional responses",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "response": "string",
+      "sources": [
+        "any"
+      ],
+      "tone": "string",
+      "needs_human_support": "boolean"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "error",
+    "result": {
+      "response": "I'm sorry, but I couldn't find specific instructions for resetting your password in the knowledge base. Please refer to your account portal or contact human support for direct assistance with password reset.",
+      "sources": [],
+      "tone": "professional and friendly",
+      "needs_human_support": true
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-21T12:58:51Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "error",
+    "result": {
+      "response": "I'm sorry, but I couldn't find specific instructions for resetting your password in the knowledge base. Please refer to your account portal or contact human support for direct assistance with password reset.",
+      "sources": [],
+      "tone": "professional and friendly",
+      "needs_human_support": true
+    },
+    "metadata": {
+      "agent_name": "Customer Support Agent",
+      "timestamp": "2024-06-21T12:58:51Z"
+    }
+  },
+  "test_timestamp": "2026-01-04T19:07:16.147352",
+  "test_passed": true
+}
